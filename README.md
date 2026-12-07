@@ -44,11 +44,11 @@ erDiagram
         string endereco
     }
     CLIENTE_PF {
-        int idCliente PK_FK
+        int idCliente PK
         string cpf UK
     }
     CLIENTE_PJ {
-        int idCliente PK_FK
+        int idCliente PK
         string cnpj UK
         string razaoSocial
     }
